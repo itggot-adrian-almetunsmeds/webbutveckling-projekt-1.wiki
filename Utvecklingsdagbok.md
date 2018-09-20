@@ -1,4 +1,4 @@
-##### 20/9/2018
+#### 20/9/2018
 Vad gick bra idag?
 * vi kom upp med en idee till en fanpage
 * vi gjorde en skiss
