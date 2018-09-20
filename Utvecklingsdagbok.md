@@ -10,3 +10,7 @@
 ## Vad ska vi göra nästa gång?
 * Gå igenom förra lektionens framgång
 * börja koda
+
+
+
+#### 20/9/2018
