@@ -1,1 +1,2 @@
-Welcome to the webbutveckling-projekt-1 wiki!
+Välkommen till Wikin för detta projekt. 
+Navigera runt med hjälp av flikarna till höger.
