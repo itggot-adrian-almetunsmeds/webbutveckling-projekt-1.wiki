@@ -1,4 +1,18 @@
 ***
+#### 11/10/2018
+Vad gick bra idag?
+*Vi fick igång bild sidan och huvudsidan. Samt grunden till om sidan.
+*Fixade fel i koden
+
+Vad hade vi för problem idag?
+*Vi har problem med nav knapparna som inte vill placeras där vi vill det.
+
+Vad ska vi göra nästa gång?
+*Få färdigt film sidan
+*Lägga till resterande bilder
+*Lösa knapp problemen
+
+***
 
 #### 04/10/2018
 Vad gick bra idag?
