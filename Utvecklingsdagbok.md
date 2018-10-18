@@ -1,4 +1,19 @@
 ***
+#### 18/10/2018
+Vad gick bra idag?
+* Vi fixade våra knappar.
+* Fick in en del bilder, samt filmer
+* Vi fick en 
+
+Vad hade vi för problem idag?
+* Vi hade problem med grid som inte ville visas så som vi hade tänkt.
+* Centrering av saker till vänster.
+
+Vad skulle vi göra nästa gång?
+* Fixa postionen av text
+* Fixa dropdown meny för filmerna
+
+***
 #### 11/10/2018
 Vad gick bra idag?
 * Vi fick igång bild sidan och huvudsidan. Samt grunden till om sidan.
